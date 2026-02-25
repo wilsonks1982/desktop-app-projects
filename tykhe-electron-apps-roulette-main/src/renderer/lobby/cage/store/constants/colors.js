@@ -1,0 +1,23 @@
+import { AB_COLORS, } from '../../constants';
+
+const { BOARD_COLORS, ROADMAP_BORDER_COLOR, } = AB_COLORS;
+
+export const SIDEBETS_TEXT_COLOR = '#dbdbdb';
+export const OPACITY_LOW = 0.65;
+export const OPACITY_MEDIUM = 0.78;
+export const OPACITY_HIGH = 0.85;
+export const BORDER_COLOR = ROADMAP_BORDER_COLOR; // '#292D55';
+
+export const BG_COLORS_MAP = {
+  Andar: BOARD_COLORS.ANDAR,
+  Bahar: BOARD_COLORS.BAHAR,
+  JOKER: BOARD_COLORS.JOKER,
+  SIDEBETS: BOARD_COLORS.SIDEBETS,
+};
+
+export const COLORS_MAP = {
+  Andar: BOARD_COLORS.ANDAR_TEXT,
+  Bahar: BOARD_COLORS.BAHAR_TEXT,
+  JOKER: BOARD_COLORS.JOKER,
+  SIDEBETS: BOARD_COLORS.SIDEBETS,
+};

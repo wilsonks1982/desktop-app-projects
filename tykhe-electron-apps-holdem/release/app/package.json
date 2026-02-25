@@ -1,0 +1,18 @@
+{
+    "name": "tykhe-holdem-apps",
+    "version": "2.0.0",
+    "description": "Desktop version",
+    "main": "./dist/main/holdem/main.js",
+    "author": {
+      "name": "Wilson Sam",
+      "email": "wilsonks@gmail.com"
+    },
+    "scripts": {
+      "electron-rebuild": "node -r ts-node/register ../../scripts/holdem/electron-rebuild.js",
+      "link-modules": "node -r ts-node/register ../../scripts/holdem/link-modules.ts",
+      "postinstall": "npm run electron-rebuild && npm run link-modules"
+    },
+    "dependencies": {
+    },
+    "license": "MIT"
+  }

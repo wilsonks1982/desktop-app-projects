@@ -1,0 +1,18 @@
+{
+    "name": "tykhe-roulette",
+    "version": "2.0.0",
+    "description": "Desktop version",
+    "main": "./dist/main/roulette/main.js",
+    "author": {
+      "name": "Wilson Sam",
+      "email": "wilsonks@gmail.com"
+    },
+    "scripts": {
+      "electron-rebuild": "node -r ts-node/register ../../scripts/electron-rebuild.js",
+      "link-modules": "node -r ts-node/register ../../scripts/link-modules.ts",
+      "postinstall": "npm run electron-rebuild && npm run link-modules"
+    },
+    "dependencies": {
+    },
+    "license": "MIT"
+  }

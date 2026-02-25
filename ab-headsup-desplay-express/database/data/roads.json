@@ -1,0 +1,1009 @@
+{
+  "bead": {
+    "items": [
+      {
+        "roundId": 2,
+        "isPlayerPair": false,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Player",
+        "coordinates": [0, 0]
+      },
+      {
+        "roundId": 3,
+        "isPlayerPair": false,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Banker",
+        "coordinates": [1, 0]
+      },
+      {
+        "roundId": 4,
+        "isPlayerPair": false,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Banker",
+        "coordinates": [2, 0]
+      },
+      {
+        "roundId": 5,
+        "isPlayerPair": true,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Banker",
+        "coordinates": [3, 0]
+      },
+      {
+        "roundId": 6,
+        "isPlayerPair": true,
+        "isBankerPair": true,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Banker",
+        "coordinates": [4, 0]
+      },
+      {
+        "roundId": 7,
+        "isPlayerPair": true,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Player",
+        "coordinates": [5, 0]
+      },
+      {
+        "roundId": 8,
+        "isPlayerPair": false,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Player",
+        "coordinates": [0, 1]
+      },
+      {
+        "roundId": 9,
+        "isPlayerPair": true,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Banker",
+        "coordinates": [1, 1]
+      },
+      {
+        "roundId": 10,
+        "isPlayerPair": false,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Player",
+        "coordinates": [2, 1]
+      }
+    ],
+    "rows": 6,
+    "columns": 12,
+    "count": 9,
+    "firstEmptyColumn": 2,
+    "latest": {
+      "roundId": 10,
+      "isPlayerPair": false,
+      "isBankerPair": false,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Player",
+      "coordinates": [2, 1]
+    }
+  },
+  "big": {
+    "items": [
+      {
+        "roundId": 2,
+        "isPlayerPair": false,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Player",
+        "coordinates": [0, 0],
+        "addsColumn": false
+      },
+      {
+        "roundId": 3,
+        "isPlayerPair": false,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Banker",
+        "coordinates": [0, 1],
+        "addsColumn": false
+      },
+      {
+        "roundId": 4,
+        "isPlayerPair": false,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Banker",
+        "coordinates": [1, 1],
+        "addsColumn": false
+      },
+      {
+        "roundId": 5,
+        "isPlayerPair": true,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Banker",
+        "coordinates": [2, 1],
+        "addsColumn": false
+      },
+      {
+        "roundId": 6,
+        "isPlayerPair": true,
+        "isBankerPair": true,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Banker",
+        "coordinates": [3, 1],
+        "addsColumn": false
+      },
+      {
+        "roundId": 7,
+        "isPlayerPair": true,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Player",
+        "coordinates": [0, 2],
+        "addsColumn": false
+      },
+      {
+        "roundId": 8,
+        "isPlayerPair": false,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Player",
+        "coordinates": [1, 2],
+        "addsColumn": false
+      },
+      {
+        "roundId": 9,
+        "isPlayerPair": true,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Banker",
+        "coordinates": [0, 3],
+        "addsColumn": false
+      },
+      {
+        "roundId": 10,
+        "isPlayerPair": false,
+        "isBankerPair": false,
+        "isNaturalHand": false,
+        "isSuitedTie": false,
+        "BankerCards": [],
+        "PlayerCards": [],
+        "playerHandValue": 0,
+        "bankerHandValue": 0,
+        "CardHandValue": 0,
+        "WinningHand": "Player",
+        "coordinates": [0, 4],
+        "addsColumn": false
+      }
+    ],
+    "rows": 6,
+    "columns": 12,
+    "count": 9,
+    "rowsMatrix": {
+      "0": {
+        "0": {
+          "roundId": 2,
+          "isPlayerPair": false,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Player",
+          "coordinates": [0, 0]
+        },
+        "1": {
+          "roundId": 3,
+          "isPlayerPair": false,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Banker",
+          "coordinates": [0, 1]
+        },
+        "2": {
+          "roundId": 7,
+          "isPlayerPair": true,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Player",
+          "coordinates": [0, 2]
+        },
+        "3": {
+          "roundId": 9,
+          "isPlayerPair": true,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Banker",
+          "coordinates": [0, 3]
+        },
+        "4": {
+          "roundId": 10,
+          "isPlayerPair": false,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Player",
+          "coordinates": [0, 4]
+        }
+      },
+      "1": {
+        "1": {
+          "roundId": 4,
+          "isPlayerPair": false,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Banker",
+          "coordinates": [1, 1]
+        },
+        "2": {
+          "roundId": 8,
+          "isPlayerPair": false,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Player",
+          "coordinates": [1, 2]
+        }
+      },
+      "2": {
+        "1": {
+          "roundId": 5,
+          "isPlayerPair": true,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Banker",
+          "coordinates": [2, 1]
+        }
+      },
+      "3": {
+        "1": {
+          "roundId": 6,
+          "isPlayerPair": true,
+          "isBankerPair": true,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Banker",
+          "coordinates": [3, 1]
+        }
+      },
+      "4": [],
+      "5": []
+    },
+    "columnsMatrix": [
+      [
+        {
+          "roundId": 2,
+          "isPlayerPair": false,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Player",
+          "coordinates": [0, 0],
+          "addsColumn": false
+        }
+      ],
+      [
+        {
+          "roundId": 3,
+          "isPlayerPair": false,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Banker",
+          "coordinates": [0, 1],
+          "derived": {}
+        },
+        {
+          "roundId": 4,
+          "isPlayerPair": false,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Banker",
+          "coordinates": [1, 1],
+          "derived": {
+            "bigEye": true
+          }
+        },
+        {
+          "roundId": 5,
+          "isPlayerPair": true,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Banker",
+          "coordinates": [2, 1],
+          "derived": {
+            "bigEye": true
+          }
+        },
+        {
+          "roundId": 6,
+          "isPlayerPair": true,
+          "isBankerPair": true,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Banker",
+          "coordinates": [3, 1],
+          "derived": {
+            "bigEye": true
+          }
+        }
+      ],
+      [
+        {
+          "roundId": 7,
+          "isPlayerPair": true,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Player",
+          "coordinates": [0, 2],
+          "derived": {
+            "bigEye": true
+          }
+        },
+        {
+          "roundId": 8,
+          "isPlayerPair": false,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Player",
+          "coordinates": [1, 2],
+          "derived": {
+            "bigEye": true,
+            "small": true
+          }
+        }
+      ],
+      [
+        {
+          "roundId": 9,
+          "isPlayerPair": true,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Banker",
+          "coordinates": [0, 3],
+          "derived": {
+            "bigEye": true,
+            "small": true
+          }
+        }
+      ],
+      [
+        {
+          "roundId": 10,
+          "isPlayerPair": false,
+          "isBankerPair": false,
+          "isNaturalHand": false,
+          "isSuitedTie": false,
+          "BankerCards": [],
+          "PlayerCards": [],
+          "playerHandValue": 0,
+          "bankerHandValue": 0,
+          "CardHandValue": 0,
+          "WinningHand": "Player",
+          "coordinates": [0, 4],
+          "derived": {
+            "bigEye": true,
+            "small": true,
+            "cockroach": true
+          }
+        }
+      ]
+    ],
+    "firstEmptyColumn": 5,
+    "latest": {
+      "roundId": 10,
+      "isPlayerPair": false,
+      "isBankerPair": false,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Player",
+      "coordinates": [0, 4],
+      "addsColumn": false
+    }
+  },
+  "bigEye": {
+    "items": [
+      {
+        "roundId": 4,
+        "WinningHand": "Player",
+        "coordinates": [0, 0],
+        "addsColumn": false
+      },
+      {
+        "roundId": 5,
+        "WinningHand": "Banker",
+        "coordinates": [0, 1],
+        "addsColumn": false
+      },
+      {
+        "roundId": 6,
+        "WinningHand": "Banker",
+        "coordinates": [1, 1],
+        "addsColumn": false
+      },
+      {
+        "roundId": 7,
+        "WinningHand": "Player",
+        "coordinates": [0, 2],
+        "addsColumn": false
+      },
+      {
+        "roundId": 8,
+        "WinningHand": "Banker",
+        "coordinates": [0, 3],
+        "addsColumn": false
+      },
+      {
+        "roundId": 9,
+        "WinningHand": "Player",
+        "coordinates": [0, 4],
+        "addsColumn": false
+      },
+      {
+        "roundId": 10,
+        "WinningHand": "Player",
+        "coordinates": [1, 4],
+        "addsColumn": false
+      }
+    ],
+    "rows": 6,
+    "columns": 12,
+    "count": 7,
+    "rowsMatrix": {
+      "0": {
+        "0": {
+          "roundId": 4,
+          "WinningHand": "Player",
+          "coordinates": [0, 0]
+        },
+        "1": {
+          "roundId": 5,
+          "WinningHand": "Banker",
+          "coordinates": [0, 1]
+        },
+        "2": {
+          "roundId": 7,
+          "WinningHand": "Player",
+          "coordinates": [0, 2]
+        },
+        "3": {
+          "roundId": 8,
+          "WinningHand": "Banker",
+          "coordinates": [0, 3]
+        },
+        "4": {
+          "roundId": 9,
+          "WinningHand": "Player",
+          "coordinates": [0, 4]
+        }
+      },
+      "1": {
+        "1": {
+          "roundId": 6,
+          "WinningHand": "Banker",
+          "coordinates": [1, 1]
+        },
+        "4": {
+          "roundId": 10,
+          "WinningHand": "Player",
+          "coordinates": [1, 4]
+        }
+      },
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "columnsMatrix": [
+      [
+        {
+          "roundId": 4,
+          "WinningHand": "Player",
+          "coordinates": [0, 0],
+          "addsColumn": false
+        }
+      ],
+      [
+        {
+          "roundId": 5,
+          "WinningHand": "Banker",
+          "coordinates": [0, 1],
+          "derived": {}
+        },
+        {
+          "roundId": 6,
+          "WinningHand": "Banker",
+          "coordinates": [1, 1],
+          "derived": {}
+        }
+      ],
+      [
+        {
+          "roundId": 7,
+          "WinningHand": "Player",
+          "coordinates": [0, 2],
+          "derived": {}
+        }
+      ],
+      [
+        {
+          "roundId": 8,
+          "WinningHand": "Banker",
+          "coordinates": [0, 3],
+          "derived": {}
+        }
+      ],
+      [
+        {
+          "roundId": 9,
+          "WinningHand": "Player",
+          "coordinates": [0, 4],
+          "derived": {}
+        },
+        {
+          "roundId": 10,
+          "WinningHand": "Player",
+          "coordinates": [1, 4],
+          "derived": {}
+        }
+      ]
+    ],
+    "firstEmptyColumn": 5,
+    "latest": {
+      "roundId": 10,
+      "WinningHand": "Player",
+      "coordinates": [1, 4],
+      "addsColumn": false
+    }
+  },
+  "small": {
+    "items": [
+      {
+        "roundId": 8,
+        "WinningHand": "Player",
+        "coordinates": [0, 0],
+        "addsColumn": false
+      },
+      {
+        "roundId": 9,
+        "WinningHand": "Player",
+        "coordinates": [1, 0],
+        "addsColumn": false
+      },
+      {
+        "roundId": 10,
+        "WinningHand": "Player",
+        "coordinates": [2, 0],
+        "addsColumn": false
+      }
+    ],
+    "rows": 6,
+    "columns": 12,
+    "count": 3,
+    "rowsMatrix": {
+      "0": {
+        "0": {
+          "roundId": 8,
+          "WinningHand": "Player",
+          "coordinates": [0, 0]
+        }
+      },
+      "1": {
+        "0": {
+          "roundId": 9,
+          "WinningHand": "Player",
+          "coordinates": [1, 0]
+        }
+      },
+      "2": {
+        "0": {
+          "roundId": 10,
+          "WinningHand": "Player",
+          "coordinates": [2, 0]
+        }
+      },
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "columnsMatrix": [
+      [
+        {
+          "roundId": 8,
+          "WinningHand": "Player",
+          "coordinates": [0, 0],
+          "addsColumn": false
+        },
+        {
+          "roundId": 9,
+          "WinningHand": "Player",
+          "coordinates": [1, 0],
+          "derived": {}
+        },
+        {
+          "roundId": 10,
+          "WinningHand": "Player",
+          "coordinates": [2, 0],
+          "derived": {}
+        }
+      ]
+    ],
+    "firstEmptyColumn": 1,
+    "latest": {
+      "roundId": 10,
+      "WinningHand": "Player",
+      "coordinates": [2, 0],
+      "addsColumn": false
+    }
+  },
+  "cockroach": {
+    "items": [
+      {
+        "roundId": 10,
+        "WinningHand": "Banker",
+        "coordinates": [0, 0],
+        "addsColumn": false
+      }
+    ],
+    "rows": 6,
+    "columns": 12,
+    "count": 1,
+    "rowsMatrix": {
+      "0": {
+        "0": {
+          "roundId": 10,
+          "WinningHand": "Banker",
+          "coordinates": [0, 0]
+        }
+      },
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "columnsMatrix": [
+      [
+        {
+          "roundId": 10,
+          "WinningHand": "Banker",
+          "coordinates": [0, 0],
+          "addsColumn": false
+        }
+      ]
+    ],
+    "firstEmptyColumn": 1,
+    "latest": {
+      "roundId": 10,
+      "WinningHand": "Banker",
+      "coordinates": [0, 0],
+      "addsColumn": false
+    }
+  },
+  "results": [
+    {
+      "roundId": 2,
+      "isPlayerPair": false,
+      "isBankerPair": false,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Player"
+    },
+    {
+      "roundId": 3,
+      "isPlayerPair": false,
+      "isBankerPair": false,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Banker"
+    },
+    {
+      "roundId": 4,
+      "isPlayerPair": false,
+      "isBankerPair": false,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Banker"
+    },
+    {
+      "roundId": 5,
+      "isPlayerPair": true,
+      "isBankerPair": false,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Banker"
+    },
+    {
+      "roundId": 6,
+      "isPlayerPair": true,
+      "isBankerPair": true,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Banker"
+    },
+    {
+      "roundId": 7,
+      "isPlayerPair": true,
+      "isBankerPair": false,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Player"
+    },
+    {
+      "roundId": 8,
+      "isPlayerPair": false,
+      "isBankerPair": false,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Player"
+    },
+    {
+      "roundId": 9,
+      "isPlayerPair": true,
+      "isBankerPair": false,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Banker"
+    },
+    {
+      "roundId": 10,
+      "isPlayerPair": false,
+      "isBankerPair": false,
+      "isNaturalHand": false,
+      "isSuitedTie": false,
+      "BankerCards": [],
+      "PlayerCards": [],
+      "playerHandValue": 0,
+      "bankerHandValue": 0,
+      "CardHandValue": 0,
+      "WinningHand": "Player"
+    }
+  ]
+}
